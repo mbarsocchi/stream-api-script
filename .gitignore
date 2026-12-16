@@ -27,3 +27,4 @@
 config.php
 *.log
 playlist.txt
+state.json
